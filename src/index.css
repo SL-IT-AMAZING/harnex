@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Code", monospace;
+}
+
+/* Semantic token aliases → Radix Themes CSS variables */
+.radix-themes {
+  /* Backgrounds */
+  --color-bg: var(--color-background);
+  --color-bg-subtle: var(--gray-2);
+  --color-bg-muted: var(--gray-3);
+  --color-surface: var(--color-surface);
+  --color-overlay: var(--color-overlay);
+
+  /* Foregrounds */
+  --color-fg: var(--gray-12);
+  --color-fg-muted: var(--gray-11);
+  --color-fg-subtle: var(--gray-9);
+  --color-fg-on-accent: white;
+
+  /* Borders */
+  --color-border: var(--gray-6);
+  --color-border-hover: var(--gray-7);
+  --color-border-focus: var(--accent-8);
+
+  /* Accent aliases (for Tailwind arbitrary values in custom components) */
+  --color-accent-1: var(--accent-1);
+  --color-accent-2: var(--accent-2);
+  --color-accent-3: var(--accent-3);
+  --color-accent-4: var(--accent-4);
+  --color-accent-5: var(--accent-5);
+  --color-accent-6: var(--accent-6);
+  --color-accent-7: var(--accent-7);
+  --color-accent-8: var(--accent-8);
+  --color-accent-9: var(--accent-9);
+  --color-accent-10: var(--accent-10);
+  --color-accent-11: var(--accent-11);
+  --color-accent-12: var(--accent-12);
+
+  /* Gray aliases */
+  --color-gray-1: var(--gray-1);
+  --color-gray-2: var(--gray-2);
+  --color-gray-3: var(--gray-3);
+  --color-gray-4: var(--gray-4);
+  --color-gray-5: var(--gray-5);
+  --color-gray-6: var(--gray-6);
+  --color-gray-7: var(--gray-7);
+  --color-gray-8: var(--gray-8);
+  --color-gray-9: var(--gray-9);
+  --color-gray-10: var(--gray-10);
+  --color-gray-11: var(--gray-11);
+  --color-gray-12: var(--gray-12);
+
+  /* Red aliases */
+  --color-red-1: var(--red-1);
+  --color-red-2: var(--red-2);
+  --color-red-3: var(--red-3);
+  --color-red-4: var(--red-4);
+  --color-red-5: var(--red-5);
+  --color-red-6: var(--red-6);
+  --color-red-7: var(--red-7);
+  --color-red-8: var(--red-8);
+  --color-red-9: var(--red-9);
+  --color-red-10: var(--red-10);
+  --color-red-11: var(--red-11);
+  --color-red-12: var(--red-12);
+
+  /* Radius aliases */
+  --radius-sm: var(--radius-2);
+  --radius-md: var(--radius-3);
+  --radius-lg: var(--radius-4);
+  --radius-xl: var(--radius-5);
+  --radius-full: 9999px;
+
+  /* Sidebar elevation */
+  --sidebar-shadow: 2px 0 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Dark mode: stronger sidebar shadow (Radix .dark class) */
+.dark.radix-themes,
+:is(.dark) .radix-themes {
+  --sidebar-shadow: 2px 0 16px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ══════════════════════════════════════════════
+ *  BASE LAYER
+ * ══════════════════════════════════════════════ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--gray-12);
+  min-height: 100vh;
+}
+
+/* ── Hide all scrollbars ── */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
